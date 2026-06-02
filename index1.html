@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>jQuery DOM Traversal</title>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+  <h2>jQuery DOM Traversal</h2>
+
+  <div id="parent">
+    <p>Child 1</p>
+    <p>Child 2</p>
+    <p>Child 3</p>
+  </div>
+
+  <button id="showBtn">Show Elements</button>
+
+  <script>
+    $("#showBtn").click(function () {
+
+   
+      console.log("Parent:", $("#parent"));
+
+      console.log("First Child:", $("#parent").children().first());
+
+      
+      console.log("Last Child:", $("#parent").children().last());
+
+    
+      console.log("All Children:");
+      $("#parent").children().each(function () {
+        console.log($(this).text());
+      });
+
+    });
+  </script>
+
+</body>
+</html>
